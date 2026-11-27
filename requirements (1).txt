@@ -1,0 +1,17 @@
+# Earthquake Damage Prediction (PRCP-1015)
+# Lower bounds only, so it installs on most recent Python 3.9+ environments.
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.2
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+
+# Run the notebook
+notebook>=6.5
+ipykernel>=6.0
+
+# Optional: adds XGBoost / LightGBM to the model comparison (the notebook skips them if missing)
+# xgboost>=1.7
+# lightgbm>=3.3
